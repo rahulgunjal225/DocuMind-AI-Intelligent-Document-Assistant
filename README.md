@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Django DocChat — AI-Powered Document Chat Platform
 
 A web application built with Django that allows users to upload PDF files and have intelligent AI-powered conversations with their content. The application uses a full Retrieval-Augmented Generation (RAG) pipeline powered by **Pinecone hybrid search** (dense + sparse BM25 vectors) and OpenAI, with a clean, responsive interface and real-time streaming responses. Background tasks are powered by **Celery** with **Upstash Redis** as the broker.
@@ -360,3 +361,6 @@ This project is maintained by Nascenture, a software development company special
 
 - Django Development Services: https://www.nascenture.com/django-development
 - Company Website: https://www.nascenture.com
+=======
+# DocuMind-AI-Intelligent-Document-Assistant
+>>>>>>> 9c46e5d3ac1c8257561eb14bd48f4a0d6a283bc0
